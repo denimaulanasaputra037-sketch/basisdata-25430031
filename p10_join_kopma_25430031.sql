@@ -18,7 +18,7 @@ SET SESSION sql_mode = CONCAT(@@sql_mode, ',ONLY_FULL_GROUP_BY');
 -- ------------------------------------------------------------
 -- Q1 | D.1 | KI-02 | INNER JOIN | Lima barang terlaris pada Oktober 2026
 -- Jalur ERD: barang <- detail_penjualan -> penjualan
--- Harapan: 5 baris, urut dari qty terjual terbanyak ke terkecil.
+-- Harapan: 5 baris, urut dari qty terjual terbanyak ke terkecil. ☑
 -- ------------------------------------------------------------
 SELECT b.kode_barang, b.nama_barang, SUM(d.qty_detail_penjualan) AS terjual
 FROM detail_penjualan d
